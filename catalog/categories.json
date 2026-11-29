@@ -1,0 +1,114 @@
+[
+  {
+    "id": "gamedev",
+    "emoji": "🎮",
+    "fa": "توسعه بازی و موتورهای بازی‌سازی",
+    "en": "Game Development & Engines",
+    "fa_desc": "مهارت‌های تخصصی Godot 4، Unity، Unreal Engine، شیدرها، فیزیک بازی، شبکه چندنفره، هوش مصنوعی بازی و طراحی مراحل.",
+    "count": 448
+  },
+  {
+    "id": "cad-3d-bim",
+    "emoji": "🧊",
+    "fa": "طراحی سه‌بعدی، CAD، معماری و پرینت سه‌بعدی",
+    "en": "3D Modeling, CAD, BIM & 3D Printing",
+    "fa_desc": "مدل‌سازی پارامتریک و سه‌بعدی با Blender، Build123d، CadQuery، Fusion 360، Bonsai/BIM، طراحی محاسباتی و پرینت سه‌بعدی.",
+    "count": 277
+  },
+  {
+    "id": "robotics-hardware",
+    "emoji": "⚙️",
+    "fa": "رباتیک، سخت‌افزار، الکترونیک و PCB",
+    "en": "Robotics, Embedded Hardware & PCB",
+    "fa_desc": "طراحی مدار و برد PCB/PCBA، میکروکنترلرهای ESP32 و Arduino، سیستم‌عامل ربات (ROS)، فیرمور، شبیه‌سازی مدار و مکاترونیک.",
+    "count": 59
+  },
+  {
+    "id": "ai-agents",
+    "emoji": "🤖",
+    "fa": "هوش مصنوعی، ایجنت‌ها، RAG و مهندسی پرامپت",
+    "en": "AI Agents, LLMs, RAG & Prompt Engineering",
+    "fa_desc": "ساخت ایجنت‌های هوشمند (LangChain، CrewAI، AutoGPT، LlamaIndex)، سرورهای MCP، معماری حافظه، ارزیابی مدل‌ها و مهندسی پرامپت.",
+    "count": 228
+  },
+  {
+    "id": "security",
+    "emoji": "🔐",
+    "fa": "امنیت سایبری، تست نفوذ و OWASP",
+    "en": "Cybersecurity, Pentesting & Compliance",
+    "fa_desc": "تست نفوذ وب و کلود (AWS/AD)، باگ‌بانتی، بررسی آسیب‌پذیری‌های OWASP، رمزنگاری، مقاوم‌سازی انتشار و ممیزی امنیتی.",
+    "count": 128
+  },
+  {
+    "id": "databases-data",
+    "emoji": "🗄️",
+    "fa": "پایگاه‌داده، SQL و مهندسی داده",
+    "en": "Databases, SQL & Data Engineering",
+    "fa_desc": "بهینه‌سازی کوئری‌های SQL، معماری PostgreSQL و PlanetScale، نمایه‌سازی، تراکنش‌ها، داده‌های علمی و تحلیل داده.",
+    "count": 191
+  },
+  {
+    "id": "web-frontend",
+    "emoji": "🌐",
+    "fa": "توسعه وب، فرانت‌اند و رابط کاربری",
+    "en": "Web Development, Frontend & UI/UX",
+    "fa_desc": "ساخت رابط کاربری مدرن با React، Next.js، TypeScript، Tailwind CSS، گرافیک وب Three.js، دسترس‌پذیری و سیستم‌های طراحی.",
+    "count": 73
+  },
+  {
+    "id": "devops-cloud",
+    "emoji": "☁️",
+    "fa": "دواپس، کلود، اتوماسیون و گیت‌هاب",
+    "en": "DevOps, Cloud, CI/CD & Automation",
+    "fa_desc": "استقرار روی Cloudflare و کلود، Docker و Kubernetes، اتوماسیون n8n و Zapier، گیت‌هاب اکشنز و مدیریت زیرساخت.",
+    "count": 96
+  },
+  {
+    "id": "testing-qa",
+    "emoji": "🧪",
+    "fa": "تست، تضمین کیفیت (QA) و دیباگ",
+    "en": "Testing, QA & Debugging",
+    "fa_desc": "تست واحد و سرتاسری (E2E)، Playwright، ممیزی کیفیت کد، تحلیل ریشه‌ای خطاها و خودکارسازی تست نرم‌افزار.",
+    "count": 58
+  },
+  {
+    "id": "software-eng",
+    "emoji": "💻",
+    "fa": "مهندسی نرم‌افزار، معماری و الگوهای کدنویسی",
+    "en": "Software Engineering & Architecture",
+    "fa_desc": "معماری سیستم، طراحی API، بازآرایی کد (Refactoring)، الگوهای طراحی در Python، TypeScript، C#، Rust، Go و مهندسی سیستم.",
+    "count": 109
+  },
+  {
+    "id": "creative-media",
+    "emoji": "🎨",
+    "fa": "طراحی، رسانه، اسناد اداری و تولید محتوا",
+    "en": "Creative Media, Audio, Video & Documents",
+    "fa_desc": "تولید و ویرایش اسناد (PDF، DOCX، XLSX، PPTX)، طراحی بصری، موشن، پیکس‌ل‌آرت، پردازش صدا/MIDI و تایپوگرافی.",
+    "count": 45
+  },
+  {
+    "id": "science-eng",
+    "emoji": "🔬",
+    "fa": "علوم، پژوهش دانشگاهی و مهندسی تخصصی",
+    "en": "Science, Research & Academic Engineering",
+    "fa_desc": "بیوانفورماتیک، فیزیک، شیمی، ریاضیات، مهندسی مکانیک و عمران، نگارش مقالات علمی و تحلیل‌های پژوهشی.",
+    "count": 53
+  },
+  {
+    "id": "business-growth",
+    "emoji": "📊",
+    "fa": "کسب‌وکار، محصول، مارکتینگ و سئو",
+    "en": "Business, Product, Marketing & SEO",
+    "fa_desc": "مدیریت محصول، استراتژی رشد، سئو و بازاریابی، تجارت الکترونیک، مالی، عملیات تیمی و مستندسازی سازمانی.",
+    "count": 50
+  },
+  {
+    "id": "productivity-tools",
+    "emoji": "🧰",
+    "fa": "بهره‌وری، ابزارهای CLI و مهارت‌های عمومی",
+    "en": "Productivity, CLI Utilities & General",
+    "fa_desc": "ابزارهای خط فرمان، مدیریت فایل و سیستم، یادداشت‌برداری، رزومه‌سازی، ترجمه، دستیارهای روزمره و مهارت‌های کاربردی.",
+    "count": 259
+  }
+]

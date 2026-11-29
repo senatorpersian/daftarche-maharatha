@@ -1,0 +1,13 @@
+---
+description: Universal skill discovery for Daftarche-ye Maharatha (2,074 standardized AI skills)
+globs:
+alwaysApply: true
+---
+
+# Daftarche-ye Maharatha — Cursor Integration Rule
+
+When working in this repository or using its skills in Cursor:
+1. Search `catalog/skills-index.json` or `docs/fa/CATALOG.md` to locate the relevant skill name.
+2. Read `skills/<skill-name>/SKILL.md` and follow its workflow, constraints, and references.
+3. Never load unrelated skills into context; use progressive disclosure.
+4. For installing selected skills into `.cursor/skills/`, use `scripts/install.ps1` (Windows) or `scripts/install.sh` (macOS/Linux).

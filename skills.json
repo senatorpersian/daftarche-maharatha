@@ -1,0 +1,24 @@
+{
+  "$schema": "https://agentskills.io/schemas/skills-manifest-v1.json",
+  "name": "daftarche-maharatha",
+  "title": "دفترچهٔ مهارت‌ها (Daftarche-ye Maharatha)",
+  "version": "1.0.0",
+  "standard": "agentskills-v1",
+  "skills_dir": "skills",
+  "catalog": "catalog/skills-index.json",
+  "total_skills": 2074,
+  "compatible_runtimes": [
+    "antigravity",
+    "gemini-cli",
+    "claude-code",
+    "openai-codex",
+    "cursor",
+    "windsurf",
+    "github-copilot",
+    "cline",
+    "roo-code",
+    "opencode",
+    "goose",
+    "ollama-agents"
+  ]
+}
