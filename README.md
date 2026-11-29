@@ -6,7 +6,7 @@
 
 [![Skills Count](https://img.shields.io/badge/Skills-2%2C074_Verified-00C853?style=for-the-badge&logo=sparkles&logoColor=white)](docs/fa/CATALOG.md)
 [![Open Standard](https://img.shields.io/badge/Standard-AgentSkills_v1-2979FF?style=for-the-badge&logo=markdown&logoColor=white)](docs/fa/SKILL_STANDARD.md)
-[![Multi-Model](https://img.shields.io/badge/Models-Claude_%7C_GPT_%7C_Gemini_%7C_Local-8A63D2?style=for-the-badge)](docs/fa/MULTI_MODEL_GUIDE.md)
+[![Multi-Model](https://img.shields.io/badge/Models-Gemini_4_%7C_Claude_5_%7C_GPT--6_%7C_Grok_4.7_%7C_DeepSeek_V4_%7C_Qwen4-8A63D2?style=for-the-badge)](docs/fa/MULTI_MODEL_GUIDE.md)
 [![Validation](https://img.shields.io/badge/QA_Check-0_Errors-00E5FF?style=for-the-badge&logo=checkmarx&logoColor=black)](scripts/validate_skills.py)
 [![License: MIT](https://img.shields.io/badge/License-MIT-F59E0B?style=for-the-badge)](LICENSE)
 
@@ -39,22 +39,45 @@
 
 ---
 
-## 🤖 جدول سازگاری با تمام مدل‌ها و ابزارهای هوش مصنوعی
+## 🤖 جدول سازگاری با تمام مدل‌ها و ابزارهای هوش مصنوعی (به‌روزرسانی ۲۰۲۶)
 
-این مخزن طوری طراحی شده که بدون تغییر ساختار، توسط تمام ابزارهای مطرح دنیای هوش مصنوعی شناسایی و اجرا شود:
+این مخزن به‌صورت کامل بر پایهٔ استاندارد باز `agentskills.io` و بدون قفل اختصاصی روی یک مدل یا شرکت طراحی شده و با **تمامی مدل‌های مرزی (Frontier)، کدنویسی، استدلالی و متن‌باز روز دنیا** سازگار است:
 
-| ابزار / پلتفرم هوش مصنوعی | مدل‌های پشتیبانی‌شده | فایل آداپتور / مسیر نصب | وضعیت |
+### ۱. مدل‌های پشتیبانی‌شده (نسل روز دنیا)
+
+| شرکت / خانوادهٔ مدل | جدیدترین مدل‌های پشتیبانی‌شده | سطح پیشنهادی (`recommended-tier`) | نوع دسترسی |
 | :--- | :--- | :--- | :---: |
-| **Google Antigravity & Gemini CLI** | Gemini 2.5 / 3 / 4 و مدل‌های همکار | `GEMINI.md` + `skills.json` + `~/.gemini/antigravity/skills/` | ✅ کامل |
-| **Anthropic Claude Code** | Claude Opus / Sonnet / Haiku | `CLAUDE.md` + `~/.claude/skills/` | ✅ کامل |
-| **OpenAI Codex CLI & ChatGPT** | GPT-4o / o3 / GPT-5 / Codex | `AGENTS.md` + `~/.agents/skills/` | ✅ کامل |
-| **Cursor IDE** | همه مدل‌ها (Claude / GPT / Gemini) | `.cursor/rules/daftarche-skills.mdc` + `.cursor/skills/` | ✅ کامل |
-| **GitHub Copilot** | GPT / Claude / Gemini در VS Code | `.github/copilot-instructions.md` + `.github/skills/` | ✅ کامل |
-| **Windsurf / Codeium** | Cascade & همه مدل‌ها | `~/.codeium/windsurf/skills/` + `AGENTS.md` | ✅ کامل |
-| **Cline / Roo Code / OpenCode / Goose** | هر مدل API یا لوکال | `AGENTS.md` + `catalog/skills-index.json` | ✅ کامل |
-| **مدل‌های لوکال (Ollama / LM Studio)** | Qwen / DeepSeek / Llama / Mistral | راهنمای پرامپت سیستم در `docs/fa/MULTI_MODEL_GUIDE.md` | ✅ کامل |
+| **Google Gemini** | `Gemini 4 Carbon` · `Gemini 4 Neon` · `Gemini 4 Hydrogen` · `Gemini 3.8 Flash` · `3.5 Flash-Lite` | `flagship` / `balanced` / `fast` | ابری / API |
+| **Anthropic Claude** | `Claude Fable 5.2` / `Mythos 5.2` · `Claude Opus 5.5` · `Claude Sonnet 5.5` · `Claude Haiku 5.5` | `flagship` / `balanced` / `fast` | ابری / API |
+| **OpenAI (GPT & Codex)** | `GPT-6.2 Astra` · `GPT-6.1 Sol` · `GPT-6.1 Terra` · `GPT-6 Luna` (+ پروفایل‌های Codex) | `flagship` / `balanced` / `fast` | ابری / API |
+| **xAI (Grok)** | `Grok 4.7` · `Grok 4.6` · `Grok 4.5` · نسخه‌های `Grok Build / Code` | `flagship` / `balanced` | ابری / API |
+| **DeepSeek** | `DeepSeek-V4-Pro` · `DeepSeek-V4.1-Flash` | `flagship` / `balanced` / `fast` | ابری / متن‌باز |
+| **Alibaba Qwen** | `Qwen4-Max` · `Qwen3.8 / Qwen4 Open-Weight (2.4T MoE & 27B)` · `Qwen-Flash / Plus` | `flagship` / `balanced` / `fast` | ابری / متن‌باز |
+| **Meta (Llama & Muse)** | `Llama 4 Maverick` · `Llama 4 Scout (10M Context)` · `Muse Spark Open` · `Muse Glimmer (30B)` | `flagship` / `balanced` / `fast` | متن‌باز / لوکال |
+| **Mistral AI** | `Mistral Large 4` · `Voxtral 3` · `Mistral OCR 4` | `flagship` / `balanced` | ابری / متن‌باز |
+| **Zhipu AI (GLM)** | `GLM-5.4` (معماری Loop Transformer) | `flagship` / `balanced` | ابری / API |
+| **Moonshot AI (Kimi)** | `Kimi K3.1 Pro` (کانتکست 1M و Kimi Code) | `flagship` / `balanced` | ابری / API |
+| **MiniMax** | `MiniMax M3.1 Flash` · سری `MiniMax M3` | `balanced` / `fast` | ابری / متن‌باز |
+| **Amazon Bedrock (Nova)** | `Nova 2 Pro` · `Nova 2 Lite` · `Nova 2 Omni` · `Nova 2.5 Sonic` | `flagship` / `balanced` / `fast` | ابری (AWS) |
+| **Cohere** | `Command A+` · `North Mini Code (30B MoE)` | `flagship` / `balanced` | سازمانی / لوکال |
+| **NVIDIA Nemotron** | `Nemotron 3.5 Super VL (120B)` · `Nemotron 3.5 Bolt` · `Nemotron for Science` | `balanced` / `fast` | سازمانی / لوکال |
 
-📖 **برای آموزش گام‌به‌گام نصب و استفاده در تک‌تک این ابزارها (از جمله ChatGPT و Claude وب)، راهنمای [MULTI_MODEL_GUIDE.md](docs/fa/MULTI_MODEL_GUIDE.md) را بخوانید.**
+### ۲. ابزارها، IDEها و ایجنت‌های کدنویسی سازگار
+
+| ابزار / پلتفرم هوش مصنوعی | مدل‌های قابل استفاده | فایل آداپتور / مسیر نصب | وضعیت |
+| :--- | :--- | :--- | :---: |
+| **Google Antigravity & Gemini CLI** | `Gemini 4 Carbon / Neon / Hydrogen` · `3.8 Flash` · مدل‌های همکار | `GEMINI.md` + `skills.json` + `~/.gemini/antigravity/skills/` | ✅ کامل |
+| **Anthropic Claude Code** | `Claude Fable 5.2` · `Opus 5.5` · `Sonnet 5.5` · `Haiku 5.5` | `CLAUDE.md` + `~/.claude/skills/` | ✅ کامل |
+| **OpenAI Codex CLI & ChatGPT** | `GPT-6.2 Astra` · `GPT-6.1 Sol / Terra` · `GPT-6 Luna` | `AGENTS.md` + `~/.agents/skills/` | ✅ کامل |
+| **Cursor IDE** | همهٔ مدل‌ها (Claude 5 / GPT-6 / Gemini 4 / Grok 4.7 / DeepSeek V4) | `.cursor/rules/daftarche-skills.mdc` + `.cursor/skills/` | ✅ کامل |
+| **AWS Kiro** | `Claude 5` / مدل‌های Spec-Driven در Kiro | `AGENTS.md` + `.agents/skills/` | ✅ کامل |
+| **GitHub Copilot** | `GPT-6` / `Claude 5` / `Gemini 4` در VS Code و JetBrains | `.github/copilot-instructions.md` + `.github/skills/` | ✅ کامل |
+| **Windsurf / Codeium** | Cascade با پشتیبانی از تمام مدل‌های مرزی و کدنویسی | `~/.codeium/windsurf/skills/` + `AGENTS.md` | ✅ کامل |
+| **JetBrains AI & Junie / Zed / Trae / Amp / Aider** | هر مدل API یا لوکال متصل به ابزار | `AGENTS.md` + `catalog/skills-index.json` | ✅ کامل |
+| **Cline / Roo Code / OpenCode / Goose** | همهٔ ارائه‌دهندگان (OpenAI، Anthropic، Google، DeepSeek، OpenRouter، لوکال) | `AGENTS.md` + `.agents/skills/` | ✅ کامل |
+| **اجرای لوکال (Ollama / LM Studio / vLLM)** | `Qwen3.8/4` · `DeepSeek-V4` · `Llama 4 / Muse Glimmer` · `Nemotron 3.5 Bolt` · `North Mini Code` | راهنمای پرامپت سیستم در `docs/fa/MULTI_MODEL_GUIDE.md` | ✅ کامل |
+
+📖 **برای آموزش گام‌به‌گام نصب، تنظیمات دقیق و جدول تطبیق مدل‌ها در تک‌تک این ابزارها، راهنمای [MULTI_MODEL_GUIDE.md](docs/fa/MULTI_MODEL_GUIDE.md) را بخوانید.**
 
 ---
 

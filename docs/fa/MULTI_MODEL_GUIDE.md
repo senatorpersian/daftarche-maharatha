@@ -49,10 +49,10 @@
 
 ---
 
-## ۳. OpenAI Codex CLI و ChatGPT (GPT-4o / o3 / GPT-5)
+## ۳. OpenAI Codex CLI و ChatGPT (خانوادهٔ GPT-6)
 
 ### در OpenAI Codex CLI:
-Codex CLI به‌طور کامل از فایل `AGENTS.md` و استاندارد `.agents/skills/` پشتیبانی می‌کند:
+Codex CLI به‌طور کامل از فایل `AGENTS.md` و استاندارد `.agents/skills/` پشتیبانی می‌کند و با مدل‌های **`GPT-6.2 Astra`**، **`GPT-6.1 Sol`**، **`GPT-6.1 Terra`** و **`GPT-6 Luna`** به‌صورت بومی کار می‌کند:
 ```powershell
 .\scripts\install.ps1 -Target codex -Category software-eng
 ```
@@ -68,13 +68,14 @@ npx skills add senatorpersian/daftarche-maharatha --skill api-integration-specia
 
 ---
 
-## ۴. Cursor IDE
+## ۴. Cursor IDE و AWS Kiro
 
-فایل `.cursor/rules/daftarche-skills.mdc` از قبل در این مخزن آماده شده است. اگر می‌خواهید مهارت‌ها را به پروژهٔ خودتان اضافه کنید:
-```powershell
-.\scripts\install.ps1 -Target cursor -Category web-frontend
-```
-این دستور مهارت‌ها را در `.cursor/skills/` پروژهٔ شما قرار می‌دهد تا هر مدلی که در Cursor انتخاب کرده‌اید (Claude، GPT، Gemini، DeepSeek و...) بتواند از آن‌ها استفاده کند.
+- **Cursor IDE:** فایل `.cursor/rules/daftarche-skills.mdc` از قبل در این مخزن آماده شده است. برای نصب مهارت‌ها در پروژهٔ خودتان:
+  ```powershell
+  .\scripts\install.ps1 -Target cursor -Category web-frontend
+  ```
+  این دستور مهارت‌ها را در `.cursor/skills/` قرار می‌دهد تا با تمام مدل‌های فعال در Cursor (`Claude 5.5`، `GPT-6.1/6.2`، `Gemini 4`، `Grok 4.7`، `DeepSeek-V4`) اجرا شوند.
+- **AWS Kiro:** با اجرای دستور زیر با `-Target workspace`، مهارت‌ها در `.agents/skills/` قرار می‌گیرند و کنار `AGENTS.md` در جریان کار Spec-Driven (`requirements.md` / `design.md` / `tasks.md`) قابل فراخوانی هستند.
 
 ---
 
@@ -87,7 +88,7 @@ npx skills add senatorpersian/daftarche-maharatha --skill api-integration-specia
 
 ---
 
-## ۶. Windsurf، Cline، Roo Code، OpenCode و Goose
+## ۶. Windsurf، JetBrains Junie، Zed، Trae، Amp، Aider، Cline، Roo Code، OpenCode و Goose
 
 - **Windsurf:**
   ```powershell
@@ -97,29 +98,29 @@ npx skills add senatorpersian/daftarche-maharatha --skill api-integration-specia
   ```powershell
   .\scripts\install.ps1 -Target opencode -Category databases-data
   ```
-- **Cline / Roo Code / Goose:**
-  فایل `AGENTS.md` را در ریشهٔ پروژه کپی کنید و مهارت‌های مورد نیاز را با `-Target workspace` در `.agents/skills/` قرار دهید.
+- **JetBrains AI & Junie / Zed / Trae / Amp / Aider / Cline / Roo Code / Goose:**
+  فایل `AGENTS.md` را در ریشهٔ پروژه قرار دهید و مهارت‌های مورد نیاز را با `-Target workspace` در `.agents/skills/` نصب کنید تا با هر ارائه‌دهندهٔ مدل (OpenAI، Anthropic، Google، xAI، DeepSeek، Qwen، GLM، Kimi، MiniMax، OpenRouter یا لوکال) کار کنند.
 
 ---
 
-## ۷. مدل‌های لوکال و متن‌باز (Ollama / LM Studio / OpenWebUI / vLLM)
+## ۷. مدل‌های لوکال و متن‌باز (Ollama / LM Studio / vLLM / OpenWebUI)
 
-مدل‌های لوکال مانند **Qwen 2.5 / Qwen 3 Coder**، **DeepSeek R1 / V3**، **Llama 3.3 / 4** و **Mistral** معمولاً پنجرهٔ کانتکست کوچک‌تری دارند؛ به همین دلیل این نکات را رعایت کنید:
+مدل‌های متن‌باز جدید مانند **`Qwen3.8 / Qwen4`**، **`DeepSeek-V4`**، **`Llama 4 Maverick / Scout`**، **`Muse Glimmer (30B)`**، **`Mistral Large 4`**، **`Nemotron 3.5 Bolt`** و **`North Mini Code`** کیفیت بسیار بالایی دارند، اما در سخت‌افزارهای شخصی بهتر است مدیریت کانتکست رعایت شود:
 
 1. **هرگز چند مهارت غیرمرتبط را هم‌زمان در System Prompt نگذارید.**
 2. فقط محتوای `SKILL.md` مهارت مرتبط (بدون بخش‌های اضافی) را به عنوان `System Prompt` وارد کنید.
-3. اگر مهارت از دستورهای ابزار محور (مثل MCP یا `Bash`) نام برده و ابزار لوکال شما آن را ندارد، در پایان System Prompt اضافه کنید:
+3. اگر مهارت از دستورهای ابزارمحور (مثل MCP یا `Bash`) نام برده و محیط لوکال شما آن را ندارد، در پایان System Prompt اضافه کنید:
    > «در صورت نبود ابزار مستقیم اجرا، کد و دستورات کامل قابل اجرا را به‌صورت مرحله‌به‌مرحله ارائه بده.»
-4. اگر مدل شما در سطح `fast` یا `balanced` است، از مهارت‌های سبک‌تر استفاده کنید و برای مهارت‌های پیچیده (`recommended-tier: flagship`) از مدل‌های قدرتمندتر (مثل Qwen-72B / DeepSeek-R1 / مدل‌های ابری) بهره بگیرید.
+4. اگر از مدل‌های سبک یا ردهٔ سریع (`fast`) استفاده می‌کنید، سراغ مهارت‌های سبک‌تر بروید و برای مهارت‌های معماری/تحلیلی (`recommended-tier: flagship`) از مدل‌های قدرتمندتر (`DeepSeek-V4-Pro`، `Qwen4`، `Muse Spark Open` یا مدل‌های مرزی ابری) بهره بگیرید.
 
 ---
 
-## ۸. تطبیق رده‌های مدل (`recommended-tier`)
+## ۸. تطبیق رده‌های مدل (`recommended-tier`) با مدل‌های روز دنیا
 
 در فایل‌های استانداردشدهٔ این مخزن، به جای قفل کردن نام یک مدل خاص، راهنمای ردهٔ توانمندی درج شده است:
 
-| مقدار `recommended-tier` | معادل پیشنهادی در Gemini / Antigravity | معادل پیشنهادی در OpenAI | معادل پیشنهادی در Claude | معادل پیشنهادی در مدل‌های لوکال |
-| :--- | :--- | :--- | :--- | :--- |
-| **`fast`** | Gemini Flash / Flash-Lite | GPT-4o-mini / o4-mini | Claude Haiku | Qwen 7B–14B / Llama 8B |
-| **`balanced`** | Gemini Pro / Flash | GPT-4o / GPT-5 | Claude Sonnet | Qwen 32B / DeepSeek V3 |
-| **`flagship`** | Gemini Pro (High Reasoning) | o3 / GPT-5 Thinking | Claude Opus | DeepSeek R1 / Qwen 72B+ |
+| رده (`recommended-tier`) | Google Gemini | Anthropic Claude | OpenAI | xAI / DeepSeek / Qwen / GLM / Kimi | مدل‌های لوکال و لبه‌ای |
+| :--- | :--- | :--- | :--- | :--- | :--- |
+| **`fast`** | `Gemini 3.8 Flash` · `3.5 Flash-Lite` | `Claude Haiku 5.5` | `GPT-6 Luna` · `GPT-6.1 Terra` | `DeepSeek-V4.1-Flash` · `Qwen-Flash` · `MiniMax M3.1 Flash` | `Nemotron 3.5 Bolt E4B` · `Qwen3.8` سبک |
+| **`balanced`** | `Gemini 4 Hydrogen` · `Gemini 4 Neon` | `Claude Sonnet 5.5` | `GPT-6.1 Sol` | `Grok 4.6 / Build` · `Qwen-Plus` · `Amazon Nova 2 Lite/Pro` | `Muse Glimmer (30B)` · `North Mini Code (30B)` · `Llama 4 Scout` |
+| **`flagship`** | `Gemini 4 Carbon` · `Gemini 4 Neon` | `Claude Fable/Mythos 5.2` · `Opus 5.5` | `GPT-6.2 Astra` | `Grok 4.7` · `DeepSeek-V4-Pro` · `Qwen4-Max` · `GLM-5.4` · `Kimi K3.1 Pro` · `Mistral Large 4` | `Qwen3.8-2.4T MoE` · `Muse Spark Open` · `Llama 4 Maverick` |

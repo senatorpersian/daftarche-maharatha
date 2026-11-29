@@ -10,7 +10,7 @@ This repository (**دفترچهٔ مهارت‌ها / Daftarche-ye Maharatha**) 
    - Load `skills/<skill-name>/references/` or run `skills/<skill-name>/scripts/` only when referenced by the skill instructions.
 
 2. **Model-Agnostic Execution:**
-   - Top-level `model:` locks have been removed across all skills for universal compatibility across **Gemini**, **Claude**, **GPT / Codex**, **Cursor**, **Copilot**, **DeepSeek**, **Qwen**, **Llama**, and local Ollama/vLLM models.
+   - Top-level `model:` locks have been removed across all skills for universal compatibility across **Gemini 4 / 3.8**, **Claude 5.5 / Fable 5.2**, **GPT-6.2 / 6.1 / 6**, **Grok 4.7**, **DeepSeek-V4**, **Qwen4 / Qwen3.8**, **Llama 4 / Muse**, **Mistral Large 4**, **GLM-5.4**, **Kimi K3.1**, **MiniMax M3.1**, **Amazon Nova 2**, **Cohere Command A+**, **NVIDIA Nemotron 3.5**, and local Ollama/LM Studio/vLLM runtimes.
    - If `metadata.recommended-tier` is present (`fast`, `balanced`, `flagship`), treat it as a capability hint for choosing an equivalent model on your platform.
    - If a skill mentions platform-specific paths (e.g., `~/.claude/` or `$ARGUMENTS`) or optional MCP tool names, adapt them natively to your current agent runtime and available tools.
 
