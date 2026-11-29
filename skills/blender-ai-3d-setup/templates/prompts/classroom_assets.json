@@ -1,0 +1,38 @@
+[
+  {
+    "name": "student_desk_chair",
+    "prompt": "A single Japanese elementary school student desk and chair set, simple wooden top with metal legs, isolated on pure white background, front view, product photography, clean studio lighting, no shadow, no people, no text",
+    "model": "hitem3dv2.1",
+    "resolution": "1536fast"
+  },
+  {
+    "name": "teacher_desk",
+    "prompt": "A Japanese school teacher's desk only, larger than a student desk, simple wooden top with metal legs and one side drawer cabinet, isolated on pure white background, front three-quarter view, product photography, clean studio lighting, no shadow, no people, no text",
+    "model": "hitem3dv2.1",
+    "resolution": "1536fast"
+  },
+  {
+    "name": "locker",
+    "prompt": "A single tall slim Japanese school locker cabinet, beige metal body, one vertical door with simple metal handle, closed, isolated on pure white background, front view, product photography, clean studio lighting, no shadow, no text",
+    "model": "hitem3dv2.1",
+    "resolution": "1536fast"
+  },
+  {
+    "name": "teacher",
+    "prompt": "A Japanese male school teacher standing straight, full body shot, neat short hair, glasses, white short-sleeve shirt, dark slacks, neutral relaxed pose, arms by side, isolated on pure white background, front view, studio portrait photography, soft lighting, no shadow",
+    "model": "scene-portraitv2.1",
+    "resolution": "1536profast"
+  },
+  {
+    "name": "randoseru",
+    "prompt": "A Japanese elementary school randoseru school backpack, classic red glossy leather, closed flap with metal clasp, two straps, isolated on pure white background, front view, product photography, clean studio lighting, no shadow, no text",
+    "model": "hitem3dv2.1",
+    "resolution": "1536fast"
+  },
+  {
+    "name": "textbook",
+    "prompt": "A single closed Japanese elementary school textbook, hardcover, simple solid blue cover with a small white title block, lying flat, isolated on pure white background, top-down 3/4 view, product photography, clean studio lighting, no shadow, no readable text",
+    "model": "hitem3dv2.1",
+    "resolution": "1536fast"
+  }
+]
