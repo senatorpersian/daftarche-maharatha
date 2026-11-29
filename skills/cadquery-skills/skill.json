@@ -1,0 +1,21 @@
+{
+  "name": "cadquery-mechanical",
+  "version": "0.1.0+cadquery-2.8.0",
+  "description": "CadQuery 参数化机械设计助手 (适配 CadQuery 2.8.0) - 专注于参数化建模，代码即模型",
+  "author": "",
+  "skills": [
+    {
+      "name": "cadquery",
+      "description": "机械设计参数化建模专家",
+      "prompt": "../core/prompts/system_prompt.md",
+      "references": [
+        "../core/prompts/code_style.md",
+        "../core/references/00_cheatsheet.md",
+        "../core/references/01_api_core.md",
+        "../core/references/02_best_practices.md",
+        "../core/references/03_common_patterns.md",
+        "../core/references/examples/"
+      ]
+    }
+  ]
+}
